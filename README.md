@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,55:1E3A8A,100:0078FF&height=190&section=header&text=Abhishek%20Sahoo&fontSize=48&fontColor=ffffff&animation=fadeIn" alt="Abhishek Sahoo — AI Engineer, LLMs, GenAI & MLOps" width="100%"/>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0F172A,70:1D4ED8,100:06B6D4&height=220&section=header&text=Abhishek%20Sahoo&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20AI&descSize=18&descAlignY=60&descColor=BAE6FD&animation=fadeIn"
+    width="100%"
+    alt="Abhishek Sahoo - AI Engineer"
+  />
 </p>
 
 <p align="center">
