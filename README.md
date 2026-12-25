@@ -1,16 +1,9 @@
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0F172A,70:1D4ED8,100:06B6D4&height=220&section=header&text=Abhishek%20Sahoo&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%20Engineer%20%7C%20Generative%20AI%20%7C%20Agentic%20AI&descSize=18&descAlignY=60&descColor=BAE6FD&animation=fadeIn"
-    width="100%"
-    alt="Abhishek Sahoo - AI Engineer"
-  />
-</p>
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,30:3B0764,65:7E22CE,100:C026D3&height=220&section=header&text=AI-GENAI-AGENTICAI-INTELLIGENCE&fontSize=36&fontColor=FFFFFF&fontAlignY=35&desc=AI%20GENAI%20%7C%20AGENTIC%20AI%20%7C%20INTELLIGENCE&descSize=16&descAlignY=58&descColor=F5D0FE&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,30:3B0764,65:7E22CE,100:C026D3&height=220&section=header&text=ABHISHEK%20SAHOO&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=AI%20GENAI%20%7C%20AGENTIC%20AI%20%7C%20INTELLIGENCE&descSize=17&descAlignY=58&descColor=F5D0FE&animation=fadeIn"
     width="100%"
-    alt="AI GENAI | AGENTIC AI | INTELLIGENCE"
+    alt="Abhishek Sahoo - AI GENAI | AGENTIC AI | INTELLIGENCE"
   />
 </p>
 
@@ -197,8 +190,12 @@ Open to AI engineering roles, collaborations, and interesting GenAI problems.
   <a href="https://x.com/Abhishe25772758"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"/></a>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0078FF,100:1E3A8A&height=90&section=footer" alt="" width="100%"/>
-</p>
 
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,30:3B0764,65:7E22CE,100:C026D3&height=120&section=footer"
+    width="100%"
+    alt=""
+  />
+</p>
 
