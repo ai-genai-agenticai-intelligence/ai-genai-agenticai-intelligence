@@ -1,9 +1,8 @@
-
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,30:3B0764,65:7E22CE,100:C026D3&height=220&section=header&text=ABHISHEK%20SAHOO&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=AI%20GENAI%20%7C%20AGENTIC%20AI%20%7C%20INTELLIGENCE&descSize=17&descAlignY=58&descColor=F5D0FE&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0B1F55,65:1D4ED8,100:06B6D4&height=220&section=header&text=ABHISHEK%20SAHOO&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=AI%20GENAI%20%7C%20AGENTIC%20AI%20%7C%20INTELLIGENCE&descSize=18&descAlignY=58&descColor=BAE6FD&animation=fadeIn"
     width="100%"
-    alt="Abhishek Sahoo - AI GENAI | AGENTIC AI | INTELLIGENCE"
+    alt="ABHISHEK SAHOO - AI GENAI | AGENTIC AI | INTELLIGENCE"
   />
 </p>
 
@@ -193,9 +192,10 @@ Open to AI engineering roles, collaborations, and interesting GenAI problems.
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,30:3B0764,65:7E22CE,100:C026D3&height=120&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0B1F55,65:1D4ED8,100:06B6D4&height=120&section=footer"
     width="100%"
     alt=""
   />
 </p>
+
 
