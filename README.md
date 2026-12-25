@@ -7,6 +7,14 @@
 </p>
 
 <p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,30:3B0764,65:7E22CE,100:C026D3&height=220&section=header&text=AI-GENAI-AGENTICAI-INTELLIGENCE&fontSize=36&fontColor=FFFFFF&fontAlignY=35&desc=AI%20GENAI%20%7C%20AGENTIC%20AI%20%7C%20INTELLIGENCE&descSize=16&descAlignY=58&descColor=F5D0FE&animation=fadeIn"
+    width="100%"
+    alt="AI GENAI | AGENTIC AI | INTELLIGENCE"
+  />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1000&color=3B82F6&center=true&vCenter=true&width=760&height=48&lines=%3E%20focus%3A%20machine%20learning%20%26%20generative%20AI;%3E%20building%3A%20multi-agent%20systems%20%26%20RAG%20pipelines;%3E%20stack%3A%20PyTorch%20%7C%20TensorFlow%20%7C%20LangChain;%3E%20learning%3A%20MLOps%20%26%20scalable%20AI%20deployment;%3E%20status%3A%20open%20to%20meaningful%20collaborations" alt="Animated focus log" width="760"/>
 </p>
 
